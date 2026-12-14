@@ -1,0 +1,131 @@
+/*
+ Iliescu are 7 litere -> 7(mod4)=3, V=3+1=4
+  culoarea 1: #6C3483   culoarea 2: #F4ECF7
+  culoarea 3: #C39BD3   culoarea 4: #4A235A */ 
+
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    color: #222222;
+}
+
+#antet {
+    background-color:#6C3483;
+    color:white;
+    padding: 15px 30px;
+}
+
+/*meniu*/
+nav{
+    background-color:#F4ECF7;
+    padding: 10px 30px;
+}
+
+/* lista din meniu*/
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+/* elementele listei unul langa altul, pe orizontala */
+nav li{
+    display:inline-block;
+    margin-right:8px;
+}
+
+/* fiecare link arata ca un buton */
+nav a {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #6C3483;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+nav a:hover{
+    background-color: #C39BD3;
+    color: #4A235A
+}
+
+/* linkul paginii curente */
+nav a.activ {
+    background-color: #4A235A;
+    color: white;
+    font-weight: bold;
+}
+
+    
+/* main */
+#main {
+    background-color: #C39BD3;
+    padding: 20px 30px;
+}
+
+#main h2,
+#main h3 {
+    color: #4A235A;
+}
+
+#main a {
+    color: #4A235A;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #4A235A;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+/* toate imaginile: chenar de 5 pixeli in culoarea 2 */
+img {
+    border: 5px solid #F4ECF7;
+}
+
+/* imaginea animata: 15% din latime, 6 pasi spre dreapta si 6 inapoi,
+   cate un pas pe secunda (12 secunde = 6 pasi dus + 6 pasi intors) */
+.animata {
+    display: block;
+    width: 15%;
+    box-sizing: border-box;   /* chenarul intra in cele 15% */
+    position: relative;       /* ca sa o putem muta cu left */
+    animation: oscilare 12s steps(6) infinite;
+}
+
+/* dus pana la marginea din dreapta (100% - 15% = 85%) si inapoi */
+@keyframes oscilare {
+    0%   { left: 0%; }
+    50%  { left: 85%; }
+    100% { left: 0%; }
+}
+
+/* tabelele: 85% din latime, centrate, cu chenare contopite */
+table {
+    width: 85%;
+    margin-left: auto;    /* marginile automate centreaza tabelul */
+    margin-right: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #4A235A;
+    padding: 6px 12px;
+}
+
+th {
+    background-color: #6C3483;
+    color: white;
+}
+
+/* randuri alternante colorate */
+tr:nth-child(odd) {
+    background-color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #F4ECF7;
+}
