@@ -139,3 +139,20 @@ tr:nth-child(even) {
     background-color: #F4ECF7;
     border-radius: 8px;
 }
+
+/* culorile casetelor: Avengers in verde, Japonia in mov */
+.verde {
+    background-color: #EBF7E3;
+    border-left: 6px solid #66B032;
+}
+
+.mov {
+    background-color: #F4ECF7;
+    border-left: 6px solid #6C3483;
+}
+
+/* banda colorata pentru titlul principal al paginilor cu subiecte */
+.banda {
+    padding: 8px 12px;
+    border-radius: 4px;
+}
