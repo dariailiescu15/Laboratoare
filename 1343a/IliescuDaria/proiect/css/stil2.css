@@ -1,0 +1,159 @@
+/*
+ stil2.css - schema de culori verde (varianta V4)
+  culoarea 1: #66B032   culoarea 2: #EBF7E3
+  culoarea 3: #9BD770   culoarea 4: #375F1B
+*/
+
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    color: #222222;
+}
+
+/* antetul: fundal in culoarea 1 */
+#antet {
+    background-color: #66B032;
+    color: #1E3510;
+    padding: 15px 30px;
+}
+
+/* meniul: fundal in culoarea 2 */
+nav{
+    background-color: #EBF7E3;
+    padding: 10px 30px;
+}
+
+/* lista din meniu: fara buline */
+nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* elementele listei unul langa altul, pe orizontala */
+nav li{
+    display: inline-block;
+    margin-right: 8px;
+}
+
+/* fiecare link arata ca un buton */
+nav a {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #375F1B;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+nav a:hover{
+    background-color: #9BD770;
+    color: #1E3510;
+}
+
+/* linkul paginii curente */
+nav a.activ {
+    background-color: #66B032;
+    color: #1E3510;
+    font-weight: bold;
+}
+
+/* sectiunea principala: fundal in culoarea 3 */
+#main {
+    background-color: #9BD770;
+    padding: 20px 30px;
+}
+
+#main h2,
+#main h3 {
+    color: #1E3510;
+}
+
+#main a {
+    color: #1E3510;
+    font-weight: bold;
+}
+
+/* footerul: fundal in culoarea 4 */
+footer {
+    background-color: #375F1B;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+/* toate imaginile: chenar de 10 pixeli in culoarea 2 */
+img {
+    border: 10px solid #EBF7E3;
+}
+
+/* imaginea animata: la fel ca in stil1.css, 15% din latime si 6 pasi */
+.animata {
+    display: block;
+    width: 15%;
+    box-sizing: border-box;   /* chenarul de 10px intra in cele 15% */
+    position: relative;
+    animation: oscilare 12s steps(6) infinite;
+}
+
+@keyframes oscilare {
+    0%   { left: 0%; }
+    50%  { left: 85%; }
+    100% { left: 0%; }
+}
+
+/* tabelele: 85% din latime, centrate, cu chenare contopite */
+table {
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #375F1B;
+    padding: 6px 12px;
+}
+
+th {
+    background-color: #375F1B;
+    color: white;
+}
+
+/* randuri alternante colorate */
+tr:nth-child(odd) {
+    background-color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #EBF7E3;
+}
+
+/* casetele cu subiectele de pe prima pagina, una langa alta */
+.subiect {
+    display: inline-block;
+    vertical-align: top;
+    width: 40%;
+    margin: 10px 2%;
+    padding: 15px;
+    background-color: #EBF7E3;
+    border-radius: 8px;
+}
+
+/* culorile casetelor: Avengers in verde, Japonia in mov */
+.verde {
+    background-color: #EBF7E3;
+    border-left: 6px solid #66B032;
+}
+
+.mov {
+    background-color: #F4ECF7;
+    border-left: 6px solid #6C3483;
+}
+
+/* banda colorata pentru titlul principal al paginilor cu subiecte */
+.banda {
+    padding: 8px 12px;
+    border-radius: 4px;
+}
