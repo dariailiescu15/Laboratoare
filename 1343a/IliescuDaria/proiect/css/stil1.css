@@ -4,25 +4,33 @@
   culoarea 3: #C39BD3   culoarea 4: #4A235A */ 
 
 
+
 body{
     margin:0;
     font-family: Arial, sans-serif;
     color: #222222;
 }
 
+/* antetul: fundal in culoarea 1, titlu cu font serif */
 #antet {
     background-color:#6C3483;
     color:white;
     padding: 15px 30px;
+    border-bottom: 6px solid #66B032;   /* linie verde sub antet */
 }
 
-/*meniu*/
+#antet h1 {
+    font-family: Georgia, serif;
+    letter-spacing: 1px;
+}
+
+/* meniu: fundal in culoarea 2 */
 nav{
     background-color:#F4ECF7;
     padding: 10px 30px;
 }
 
-/* lista din meniu*/
+/* lista din meniu: fara buline */
 nav ul{
     list-style:none;
     margin:0;
@@ -35,30 +43,33 @@ nav li{
     margin-right:8px;
 }
 
-/* fiecare link arata ca un buton */
+/* fiecare link arata ca un buton alb, cu contur */
 nav a {
     display: inline-block;
     padding: 8px 16px;
-    background-color: #6C3483;
-    color: white;
+    background-color: white;
+    color: #4A235A;
+    border: 1px solid #C39BD3;
     text-decoration: none;
     border-radius: 4px;
 }
 
+/* la trecerea mouse-ului: verde deschis */
 nav a:hover{
-    background-color: #C39BD3;
-    color: #4A235A;
+    background-color: #EBF7E3;
+    color: #1E3510;
+    border-color: #66B032;
 }
 
 /* linkul paginii curente */
 nav a.activ {
     background-color: #4A235A;
     color: white;
+    border-color: #4A235A;
     font-weight: bold;
 }
 
-    
-/* main */
+/* main: fundal in culoarea 3 */
 #main {
     background-color: #C39BD3;
     padding: 20px 30px;
@@ -74,11 +85,13 @@ nav a.activ {
     font-weight: bold;
 }
 
+/* footer: fundal in culoarea 4 */
 footer {
     background-color: #4A235A;
     color: white;
     text-align: center;
     padding: 12px;
+    border-top: 6px solid #66B032;   /* linie verde deasupra footerului */
 }
 
 /* toate imaginile: chenar de 5 pixeli in culoarea 2 */
@@ -130,29 +143,84 @@ tr:nth-child(even) {
     background-color: #F4ECF7;
 }
 
+/* panoul alb din sectiunea principala, cu text negru.
+   Fundalul sectiunii main ramane in culoarea 3 si se vede ca rama in jur. */
+.panou {
+    background-color: white;
+    color: #111111;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* titlul din panou: font serif, cu o linie subtire dedesubt */
+#main .panou h2 {
+    color: #111111;
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 28px;
+    border-bottom: 2px solid #9BD770;
+    padding-bottom: 8px;
+}
+
+/* pe paginile subiectelor, linia de sub titlu are culoarea subiectului */
+#main .panou h2.titlu-verde {
+    border-bottom-color: #66B032;
+}
+
+#main .panou h2.titlu-mov {
+    border-bottom-color: #6C3483;
+}
+
+/* casetele cu subiectele de pe prima pagina: albe, una langa alta */
 .subiect {
     display: inline-block;
     vertical-align: top;
     width: 40%;
     margin: 10px 2%;
     padding: 15px;
-    background-color: #F4ECF7;
-    border-radius: 8px;
+    background-color: white;
+    border: 1px solid #E2E2E2;
+    border-radius: 10px;
 }
 
-/* culorile casetelor: Avengers in verde, Japonia in mov */
+#main .subiect h3 {
+    font-family: Georgia, serif;
+}
+
+/* linia colorata de sus: Avengers verde, Japonia mov */
 .verde {
-    background-color: #EBF7E3;
-    border-left: 6px solid #66B032;
+    border-top: 6px solid #66B032;
 }
 
 .mov {
-    background-color: #F4ECF7;
-    border-left: 6px solid #6C3483;
+    border-top: 6px solid #6C3483;
 }
 
-/* banda colorata pentru titlul principal al paginilor cu subiecte */
-.banda {
-    padding: 8px 12px;
+/* textul din casete: Avengers verde inchis, Japonia mov inchis */
+#main .verde h3,
+#main .verde a {
+    color: #1E3510;
+}
+
+#main .mov h3,
+#main .mov a {
+    color: #4A235A;
+}
+
+/* linkurile "Citeste mai mult": arata ca o eticheta, care se coloreaza la hover */
+#main .subiect a {
+    display: inline-block;
+    padding: 4px 10px;
     border-radius: 4px;
+    text-decoration: none;
+}
+
+#main .verde a:hover {
+    background-color: #9BD770;   /* verde deschis */
+    color: #1E3510;
+}
+
+#main .mov a:hover {
+    background-color: #C39BD3;   /* mov deschis */
+    color: #4A235A;
 }
