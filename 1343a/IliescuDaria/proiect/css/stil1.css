@@ -47,7 +47,7 @@ nav a {
 
 nav a:hover{
     background-color: #C39BD3;
-    color: #4A235A
+    color: #4A235A;
 }
 
 /* linkul paginii curente */
@@ -128,4 +128,14 @@ tr:nth-child(odd) {
 
 tr:nth-child(even) {
     background-color: #F4ECF7;
+}
+
+.subiect {
+    display: inline-block;
+    vertical-align: top;
+    width: 40%;
+    margin: 10px 2%;
+    padding: 15px;
+    background-color: #F4ECF7;
+    border-radius: 8px;
 }
