@@ -2,8 +2,8 @@
  stil2.css - schema de culori verde (varianta V4)
   culoarea 1: #66B032   culoarea 2: #EBF7E3
   culoarea 3: #9BD770   culoarea 4: #375F1B
-*/
-
+  textul inchis la culoare: #1E3510
+  accente din schema mov: #6C3483, #C39BD3, #4A235A */
 
 
 body{
@@ -107,6 +107,8 @@ img {
     box-sizing: border-box;   /* chenarul de 10px intra in cele 15% */
     position: relative;
     animation: oscilare 12s steps(6) infinite;
+    margin-top: 20px;         /* spatiu fata de casetele de deasupra */
+    border: none;             /* mascota e PNG transparent, fara chenar */
 }
 
 @keyframes oscilare {
@@ -161,14 +163,6 @@ tr:nth-child(even) {
     padding-bottom: 8px;
 }
 
-/* pe paginile subiectelor, linia de sub titlu are culoarea subiectului */
-#main .panou h2.titlu-verde {
-    border-bottom-color: #66B032;
-}
-
-#main .panou h2.titlu-mov {
-    border-bottom-color: #6C3483;
-}
 
 /* casetele cu subiectele de pe prima pagina: albe, una langa alta */
 .subiect {
@@ -222,4 +216,149 @@ tr:nth-child(even) {
 #main .mov a:hover {
     background-color: #C39BD3;   /* mov deschis */
     color: #4A235A;
+}
+
+/* tema fiecarei pagini cu subiect, la fel in ambele stiluri:
+   <body class="tema-verde"> pe pagina Avengers, <body class="tema-mov"> pe pagina Japonia */
+.tema-verde .panou {
+    background-color: #DCEFCF;   /* continutul paginii: verde deschis
+                                    (diferit de culoarea 2, ca sa se vada chenarul imaginilor) */
+    border-top: 6px solid #66B032;
+}
+
+.tema-verde #main .panou h2,
+.tema-verde #main .panou h3,
+.tema-verde #main .panou h4,
+.tema-verde #main .panou a {
+    color: #1E3510;
+}
+
+.tema-verde #main .panou h2 {
+    border-bottom-color: #66B032;
+}
+
+.tema-verde th {
+    background-color: #375F1B;
+}
+
+.tema-mov .panou {
+    background-color: #EBDDF2;   /* continutul paginii: mov deschis
+                                    (diferit de culoarea 2, ca sa se vada chenarul imaginilor) */
+    border-top: 6px solid #6C3483;
+}
+
+.tema-mov #main .panou h2,
+.tema-mov #main .panou h3,
+.tema-mov #main .panou h4,
+.tema-mov #main .panou a {
+    color: #4A235A;
+}
+
+.tema-mov #main .panou h2 {
+    border-bottom-color: #6C3483;
+}
+
+.tema-mov th {
+    background-color: #6C3483;
+}
+
+/* tabelele din paginile cu tema: chenare si randuri in culoarea subiectului */
+.tema-verde th,
+.tema-verde td {
+    border-color: #375F1B;
+}
+
+.tema-verde tr:nth-child(even) {
+    background-color: #EBF7E3;
+}
+
+.tema-mov th,
+.tema-mov td {
+    border-color: #4A235A;
+}
+
+.tema-mov tr:nth-child(even) {
+    background-color: #F4ECF7;
+}
+
+/* logoul mic din antet, langa titlu */
+.logo {
+    width: 56px;
+    vertical-align: middle;   /* aliniat pe mijloc cu textul titlului */
+    margin-right: 14px;
+    border-radius: 50%;       /* rotund */
+}
+
+/* sectiunile cu orase de pe pagina Japonia: textul in stanga, poza in dreapta */
+.oras {
+    margin-bottom: 25px;
+}
+
+.oras-text {
+    display: inline-block;
+    vertical-align: top;
+    width: 60%;
+}
+
+.oras-poza {
+    display: inline-block;
+    vertical-align: top;
+    width: 35%;
+    margin-left: 3%;
+    box-sizing: border-box;   /* chenarul intra in cele 35% */
+}
+
+/* pagina Avengers: textul in stanga, cele doua fotografii una sub alta in dreapta */
+.film-text {
+    display: inline-block;
+    vertical-align: top;
+    width: 60%;
+}
+
+.film-poze {
+    display: inline-block;
+    vertical-align: top;
+    width: 35%;
+    margin-left: 3%;
+}
+
+/* cele doua fotografii: una sub alta, de 200px latime fiecare, centrate in coloana din dreapta */
+.film-poze figure {
+    margin: 0 0 15px 0;
+    text-align: center;
+}
+
+.film-poze img {
+    display: block;
+    width: 200px;
+    box-sizing: border-box;   /* chenarul intra in cei 200px */
+    margin: 0 auto;
+}
+
+/* descrierea de sub fiecare fotografie, centrata si mai mica */
+.film-poze figcaption {
+    max-width: 240px;
+    margin: 6px auto 0 auto;
+    font-size: 13px;
+    line-height: 1.3;
+    color: #1E3510;
+}
+
+/* logo-ul filmului de sub nota mea: PNG cu fundal transparent, fara chenar (ca mascota din index),
+   se plimba stanga-dreapta prin coloana de text */
+.logo-film {
+    display: block;
+    width: 40%;
+    box-sizing: border-box;
+    position: relative;         /* ca sa il putem muta cu left */
+    animation: oscilare-logo 12s steps(6) infinite;
+    border: none;               /* PNG transparent, fara chenar */
+    margin: 15px 0 0 0;         /* lipit sub nota, pornind de la stanga */
+}
+
+/* dus pana la marginea din dreapta a coloanei (100% - 40% = 60%) si inapoi */
+@keyframes oscilare-logo {
+    0%   { left: 0%; }
+    50%  { left: 60%; }
+    100% { left: 0%; }
 }
