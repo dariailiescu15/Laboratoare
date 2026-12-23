@@ -345,25 +345,6 @@ tr:nth-child(even) {
     color: #1E3510;
 }
 
-/* logo-ul filmului de sub nota mea: PNG cu fundal transparent, fara chenar (ca mascota din index),
-   se plimba stanga-dreapta prin coloana de text */
-.logo-film {
-    display: block;
-    width: 40%;
-    box-sizing: border-box;
-    position: relative;         /* ca sa il putem muta cu left */
-    animation: oscilare-logo 12s steps(6) infinite;
-    border: none;               /* PNG transparent, fara chenar */
-    margin: 15px 0 0 0;         /* lipit sub nota, pornind de la stanga */
-}
-
-/* dus pana la marginea din dreapta a coloanei (100% - 40% = 60%) si inapoi */
-@keyframes oscilare-logo {
-    0%   { left: 0%; }
-    50%  { left: 60%; }
-    100% { left: 0%; }
-}
-
 li.important {
     color: #1E3510;
     font-weight: bold;
