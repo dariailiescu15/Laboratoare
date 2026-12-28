@@ -298,15 +298,15 @@ tr:nth-child(even) {
 .oras-text {
     display: inline-block;
     vertical-align: top;
-    width: 60%;
+    width: 70%;
 }
 
 .oras-poza {
     display: inline-block;
     vertical-align: top;
-    width: 35%;
+    width: 25%;
     margin-left: 3%;
-    box-sizing: border-box;   /* chenarul intra in cele 35% */
+    box-sizing: border-box;   /* chenarul intra in cele 25% */
 }
 
 /* pagina Avengers: textul in stanga, cele doua fotografii una sub alta in dreapta */
