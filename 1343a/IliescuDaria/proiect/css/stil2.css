@@ -353,3 +353,74 @@ li.important {
     padding: 2px 8px;
     margin: 3px 0;
 }
+
+/* butoanele din antet (JavaScript): albe, cu contur, ca butoanele din meniu */
+#antet button {
+    background-color: white;
+    color: #1E3510;
+    border: 1px solid #9BD770;
+    border-radius: 4px;
+    padding: 6px 14px;
+    margin-right: 8px;
+    font-size: 14px;
+    cursor: pointer;              /* mana la trecerea mouse-ului */
+}
+
+#antet button:hover {
+    background-color: #F4ECF7;
+    color: #4A235A;
+}
+
+/* titlul de pe pagina2 pe care se da click */
+#titluCalatorie {
+    cursor: pointer;
+}
+
+/* ---------- pagina3: aplicatia cu bugetul ---------- */
+
+/* formularele: eticheta in stanga, campul in dreapta */
+.formular label {
+    display: inline-block;
+    width: 120px;
+}
+
+.formular input {
+    width: 260px;
+    padding: 5px 8px;
+    margin: 4px 0;
+    border: 1px solid #C39BD3;
+    border-radius: 4px;
+}
+
+/* butoanele din panou: din formulare si din tabel */
+.panou button {
+    background-color: #6C3483;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 14px;
+    margin: 6px 6px 6px 0;
+    cursor: pointer;
+}
+
+.panou button:hover {
+    background-color: #4A235A;
+}
+
+/* butoanele mai mici din coloana Actiuni */
+td button {
+    font-size: 13px;
+}
+
+/* mesajele aplicatiei: verde pentru succes, rosu pentru erori */
+.mesaj {
+    font-weight: bold;
+}
+
+.succes {
+    color: #1E3510;
+}
+
+.eroare {
+    color: #B00020;
+}
