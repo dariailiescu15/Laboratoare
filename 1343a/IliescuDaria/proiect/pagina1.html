@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <title>Avengers: Doomsday – Proiect PAW</title>
 <link id="stil" rel="stylesheet" href="css/stil1.css">
+<!-- tot codul JavaScript; e aici, dupa <link>, ca stilul salvat sa se aplice inainte sa apara pagina -->
+<script src="js/scripturi.js"></script>
 </head>
 <!-- tema-verde: continutul paginii e verde, in ambele stiluri -->
 <body class="tema-verde">
@@ -11,6 +13,10 @@
 <!-- antetul -->
 <div id="antet">
   <h1><img src="img/logo.png" alt="Logoul site-ului: inițialele DI" class="logo">Proiect PAW</h1>
+  <p>Avengers: Doomsday – despre film, filmele de văzut înainte și recenzia mea</p>
+  <!-- butoanele din antet: schimba stilul site-ului si fundalul sectiunii principale -->
+  <button id="butonStil">Schimbă stilul</button>
+  <button id="butonFundal">Schimbă fundalul</button>
 </div>
 
 <!-- meniul: clasa activ e pe linkul acestei pagini -->
@@ -80,11 +86,11 @@
            devin alb-negru la mouseover (din JavaScript) -->
       <div class="film-poze">
         <figure>
-          <img src="img/foto-proprie-1.jpg" alt="Fotografia mea de la cinema, la Avengers: Doomsday">
+          <img src="img/foto-proprie-1.jpg" class="foto-proprie" alt="Fotografia mea de la cinema, la Avengers: Doomsday">
           <figcaption>poza (1) de la premiera filmului la CINEMAX Veranda Mall</figcaption>
         </figure>
         <figure>
-          <img src="img/foto-proprie-2.jpg" alt="Fotografia mea de la cinema, la Avengers: Doomsday">
+          <img src="img/foto-proprie-2.jpg" class="foto-proprie" alt="Fotografia mea de la cinema, la Avengers: Doomsday">
           <figcaption>poza (2) de la premiera filmului la CINEMAX Veranda Mall</figcaption>
         </figure>
       </div>
