@@ -1,0 +1,15 @@
+[
+  { "categorie": "Transport", "descriere": "Bilet de avion București – Tokyo, dus-întors", "pret": 4500, "cantitate": 1 },
+  { "categorie": "Transport", "descriere": "Japan Rail Pass pentru 21 de zile", "pret": 3100, "cantitate": 1 },
+  { "categorie": "Cazare", "descriere": "Hotel în Tokyo (preț pe noapte)", "pret": 450, "cantitate": 6 },
+  { "categorie": "Cazare", "descriere": "Ryokan cu onsen la Kawaguchiko (preț pe noapte)", "pret": 900, "cantitate": 2 },
+  { "categorie": "Cazare", "descriere": "Hotel în Kyoto (preț pe noapte)", "pret": 400, "cantitate": 4 },
+  { "categorie": "Mâncare", "descriere": "Mâncare pe o zi", "pret": 200, "cantitate": 21 },
+  { "categorie": "Activități", "descriere": "Bilet la teamLab Planets", "pret": 190, "cantitate": 1 },
+  { "categorie": "Activități", "descriere": "Ceremonia ceaiului în Kyoto", "pret": 250, "cantitate": 1 },
+  { "categorie": "Activități", "descriere": "Feribot spre insula Miyajima (dus și întors)", "pret": 15, "cantitate": 2 },
+  { "categorie": "Suveniruri", "descriere": "Haine: un yukata (kimono de vară) și tricouri de la Uniqlo", "pret": 150, "cantitate": 4 },
+  { "categorie": "Suveniruri", "descriere": "Figurine anime din Akihabara", "pret": 120, "cantitate": 3 },
+  { "categorie": "Suveniruri", "descriere": "Produse de skincare japonez (creme, măști, protecție solară)", "pret": 60, "cantitate": 6 },
+  { "categorie": "Suveniruri", "descriere": "Pachet de matcha din Uji", "pret": 80, "cantitate": 3 }
+]

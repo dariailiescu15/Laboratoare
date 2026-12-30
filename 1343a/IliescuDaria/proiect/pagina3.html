@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<title>Aplicația: bugetul călătoriei – Proiect PAW</title>
+<link id="stil" rel="stylesheet" href="css/stil1.css">
+<!-- tot codul JavaScript; e aici, dupa <link>, ca stilul salvat sa se aplice inainte sa apara pagina -->
+<script src="js/scripturi.js"></script>
+</head>
+<!-- tema-mov: aplicatia tine de subiectul Japonia -->
+<body class="tema-mov">
+
+<!-- antetul -->
+<div id="antet">
+  <h1><img src="img/logo.png" alt="Logoul site-ului: inițialele DI" class="logo">Proiect PAW</h1>
+  <p>Aplicația – bugetul călătoriei mele în Japonia</p>
+  <!-- butoanele din antet: schimba stilul site-ului si fundalul sectiunii principale -->
+  <button id="butonStil">Schimbă stilul</button>
+  <button id="butonFundal">Schimbă fundalul</button>
+</div>
+
+<!-- meniul: clasa activ e pe linkul acestei pagini -->
+<nav>
+  <ul>
+    <li><a href="index.html">Acasă</a></li>
+    <li><a href="pagina1.html">Avengers: Doomsday</a></li>
+    <li><a href="pagina2.html">Japonia</a></li>
+    <li><a href="pagina3.html" class="activ">Aplicația</a></li>
+  </ul>
+</nav>
+
+<div id="main">
+  <div class="panou">
+    <h2>Bugetul călătoriei mele în Japonia</h2>
+    <p>Aici îmi planific cheltuielile pentru cele 21 de zile. Ca să vezi și să modifici bugetul, creează-ți un cont și autentifică-te.</p>
+
+    <!-- 1. Autentificarea -->
+    <h3>Autentificare</h3>
+    <form id="formAutentificare" class="formular">
+      <label for="nume">Nume:</label>
+      <input type="text" id="nume"><br>
+      <label for="parola">Parolă:</label>
+      <input type="password" id="parola"><br>
+      <button type="button" id="butonInregistrare">Înregistrare</button>
+      <button type="button" id="butonAutentificare">Autentificare</button>
+    </form>
+    <!-- mesajul de bun venit sau de eroare -->
+    <p id="mesajAutentificare" class="mesaj"></p>
+
+    <!-- 2. Gestiunea datelor: ascunsa pana la autentificare -->
+    <div id="gestiune" style="display: none;">
+
+      <h3>Cheltuielile mele</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Categorie</th>
+            <th>Descriere</th>
+            <th>Preț (lei)</th>
+            <th>Cantitate</th>
+            <th>Total (lei)</th>
+            <th>Acțiuni</th>
+          </tr>
+        </thead>
+        <!-- randurile se creeaza din JavaScript, din tabloul cu cheltuieli -->
+        <tbody id="corpTabel"></tbody>
+      </table>
+      <p id="totalBuget" class="mesaj"></p>
+
+      <button type="button" id="butonReincarca">Reîncarcă de pe server</button>
+      <p id="mesajDate" class="mesaj"></p>
+
+      <!-- 3. Formularul pentru adaugare si modificare -->
+      <h3 id="titluFormular">Adaugă o cheltuială</h3>
+      <form id="formCheltuiala" class="formular" novalidate>
+        <label for="categorie">Categorie:</label>
+        <input type="text" id="categorie" placeholder="de exemplu Cazare"><br>
+        <label for="descriere">Descriere:</label>
+        <input type="text" id="descriere" placeholder="de exemplu Hotel în Osaka"><br>
+        <label for="pret">Preț (lei):</label>
+        <input type="number" id="pret" min="0"><br>
+        <label for="cantitate">Cantitate:</label>
+        <input type="number" id="cantitate" min="1" max="99" placeholder="între 1 și 99"><br>
+        <button type="submit" id="butonSalveaza">Adaugă</button>
+        <button type="button" id="butonRenunta">Renunță</button>
+      </form>
+      <!-- mesajele de eroare sau de confirmare, langa formular -->
+      <div id="mesajeFormular" class="mesaj"></div>
+
+    </div>
+  </div>
+</div>
+
+<footer>
+  Copyright FSA gr. 1343 2026–2027 – Iliescu Daria
+</footer>
+
+</body>
+</html>
