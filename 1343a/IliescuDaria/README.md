@@ -226,3 +226,5 @@ Am folosit **Claude (Anthropic)** pentru:
 
 
 Am făcut singură: modelarea codului, alegerea subiectelor, a culorilor și a aspectului paginilor, fotografiile proprii, textul „Despre site”, recenzia și nota filmului, planul călătoriei și categoriile din buget. Am încărcat singură toate fișierele pe GitHub și am testat site-ul cu Live Server și pe GitHub Pages.
+
+Copyright FSA gr. 1343 2026–2027 – Iliescu Daria
