@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <title>Destinația de vis: Japonia – Proiect PAW</title>
 <link id="stil" rel="stylesheet" href="css/stil1.css">
+<!-- tot codul JavaScript; e aici, dupa <link>, ca stilul salvat sa se aplice inainte sa apara pagina -->
+<script src="js/scripturi.js"></script>
 </head>
 <!-- tema-mov: continutul paginii e mov, in ambele stiluri -->
 <body class="tema-mov">
@@ -11,6 +13,10 @@
 <!-- antetul -->
 <div id="antet">
   <h1><img src="img/logo.png" alt="Logoul site-ului: inițialele DI" class="logo">Proiect PAW</h1>
+  <p>Japonia – orașele de vizitat și călătoria mea de vis de 21 de zile</p>
+  <!-- butoanele din antet: schimba stilul site-ului si fundalul sectiunii principale -->
+  <button id="butonStil">Schimbă stilul</button>
+  <button id="butonFundal">Schimbă fundalul</button>
 </div>
 
 <!-- meniul: clasa activ e pe linkul acestei pagini -->
@@ -129,7 +135,8 @@
       <img src="img/tea.png" alt="Ceremonia japoneză a ceaiului" class="oras-poza">
     </div>
 
-    <h3>Călătoria mea perfectă: 21 de zile</h3>
+    <!-- click pe acest titlu adauga paragrafele din jurul tabelului (JavaScript) -->
+    <h3 id="titluCalatorie">Călătoria mea perfectă: 21 de zile</h3>
     <p>Călătoria mea ideală ar dura 21 de zile și ar traversa Japonia de la est la vest.
       Aș începe cu Tokyo și o excursie la Kamakura, apoi aș merge spre Muntele Fuji și prin Alpii Japonezi, la Takayama și Kanazawa.
       Partea a doua ar fi dedicată regiunii Kansai, cu Kyoto, Nara și Osaka, iar călătoria s-ar încheia la Hiroshima și pe insula Miyajima.
@@ -137,7 +144,7 @@
 
     <!-- tabelul (obligatoriu pe pagina2): rowspan uneste regiunea peste orasele ei,
          colspan uneste celulele din randul cu totalul -->
-    <table>
+    <table id="tabelCalatorie">
       <tr>
         <th>Regiune</th>
         <th>Oraș</th>
